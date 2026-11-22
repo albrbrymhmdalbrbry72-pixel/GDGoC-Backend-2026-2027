@@ -95,6 +95,3 @@
 </ul>
 </body>
 </html>
-cd GDGoC-Backend-2026-2027 
-git switch -c Task-2
-mkdir HTML
